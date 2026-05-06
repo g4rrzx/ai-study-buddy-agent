@@ -1,0 +1,37 @@
+AI Study Buddy Agent - Project Structure
+═══════════════════════════════════════════════════════════════
+
+ai-study-buddy-agent/
+│
+├── 📄 SKILL.md                 # ClawHub skill definition
+├── 📄 README.md                # Project documentation
+├── 📄 WORKFLOW.md              # Workflow diagrams & explanation
+├── 📄 config.json              # Configuration file
+├── 📄 study_buddy.sh           # Main CLI script (executable)
+├── 📄 requirements.txt         # Python dependencies
+├── 📄 FIELD_04.txt             # Mimo submission field
+├── 📄 SUBMISSION.md            # Submission guide
+├── 📄 .gitignore               # Git ignore rules
+│
+├── 📂 history/                 # Session history storage
+│   └── (auto-created)
+│
+├── 📂 materials/               # Material metadata storage
+│   └── (auto-created)
+│
+├── 📂 screenshots/             # Demo screenshots
+│   ├── 00_project_structure.txt
+│   ├── 01_help_command.png     ✅
+│   ├── 02_quiz_mode.png        ✅
+│   ├── 03_ai_tutor_chat.png    ✅
+│   ├── 04_progress_dashboard.png ✅
+│   └── 05_focus_mode.png       ✅
+│
+└── 📂 scripts/
+    ├── quiz_generator.py       # Quiz generation logic
+    ├── progress_tracker.py     # Progress tracking
+    └── ai_tutor.py             # AI tutor chat
+
+═══════════════════════════════════════════════════════════════
+Total Files: 13 core files + 5 screenshots + 3 Python scripts
+Ready for GitHub & Mimo submission! 🚀

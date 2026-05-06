@@ -1,0 +1,25 @@
+{
+  "studyProfile": {
+    "name": "Syzeee",
+    "timezone": "Asia/Jakarta",
+    "dailyGoal": 60
+  },
+  "quiz": {
+    "defaultDifficulty": "medium",
+    "questionsPerQuiz": 10,
+    "adaptiveMode": true
+  },
+  "pomodoro": {
+    "workMinutes": 25,
+    "breakMinutes": 5,
+    "longBreakAfter": 4
+  },
+  "reminders": {
+    "enabled": true,
+    "defaultTime": "20:00"
+  },
+  "notifications": {
+    "telegram": true,
+    "email": false
+  }
+}

@@ -1,0 +1,1 @@
+AI Study Buddy Agent - Personal AI learning companion yang generate adaptive quiz, track progress, dan bantu belajar lebih efektif dengan AI Tutor chat dan Pomodoro focus mode.
